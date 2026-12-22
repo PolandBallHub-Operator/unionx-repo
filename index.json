@@ -1,0 +1,19 @@
+{
+  "format": "unionx-repo-v1",
+  "base_url": "https raw githubusercontent com/PolandBallHub-Operator/unionx-repo/refs/heads/main/",
+  "packages": {
+    "htop": {
+      "version": "1.0.0",
+      "file": "package/htop.wpk"
+    },
+    "x11": {
+      "version": "1.0.0",
+      "file": "package/x11.wpk"
+    },
+    "x11-full": {
+      "version": "1.0.0",
+      "file": "package/x11-full.wpk",
+      "depends": ["x11"]
+    }
+  }
+}
