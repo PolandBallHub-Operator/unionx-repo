@@ -1,0 +1,43 @@
+name: Update package index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "package/**/*.wpk"
+      - "scripts/generate-index.mjs"
+      - ".github/workflows/update-index.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate index.json
+        env:
+          BASE_URL: "https://githubusercontent.com{{ github.repository }}/refs/heads/${{ github.ref_name }}/"
+        run: node scripts/generate-index.mjs
+
+      - name: Commit and push index.json if changed
+        run: |
+          if git diff --quiet -- index.json && [ -n "$(git ls-files index.json)" ]; then
+            echo "index.json is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add index.json
+          git commit -m "chore: update index.json"
+          git push
