@@ -2,18 +2,83 @@
   "format": "unionx-repo-v1",
   "base_url": "https://raw.githubusercontent.com/PolandBallHub-Operator/unionx-repo/refs/heads/main/",
   "packages": {
+    "nana": {
+      "version": "1.1.0",
+      "file": "package/2nbro.wpk",
+      "description": "NanihaNandemo (2N) - web browser for UnionX X11/pwm"
+    },
+    "appspot": {
+      "version": "1.0.0",
+      "file": "package/appspot.wpk",
+      "description": "AppSpot CLI frontend for the official UnionX WPK repository"
+    },
+    "gcli": {
+      "version": "1.0.0",
+      "file": "package/gcli.wpk",
+      "description": "gcli - Gemini CLI on UnionX (API key and model typed by hand, no login)"
+    },
     "htop": {
       "version": "1.0.0",
-      "file": "package/htop.wpk"
+      "file": "package/htop.wpk",
+      "description": "Interactive process viewer for UnionX (htop clone)"
     },
-    "x11": {
+    "lynx": {
       "version": "1.0.0",
-      "file": "package/x11.wpk"
+      "file": "package/lynx.wpk",
+      "description": "Text-mode web browser for UnionX CUI (Lynx-compatible keybindings, direct HTTP fetch for CORS-enabled/no-CORS sites, VT100 full-screen TUI + line-mode fallback, UTF-8/Shift_JIS/EUC-JP decoding, local file & dump support)"
+    },
+    "pfile": {
+      "version": "1.0.0",
+      "file": "package/pfile.wpk",
+      "description": "pfile - xfile work-alike file manager for UnionX X11 (also installs the xfile command)"
+    },
+    "phv": {
+      "version": "2.0.0",
+      "file": "package/phv.wpk",
+      "description": "phv - feh-like image viewer for UnionX X11/pwm"
+    },
+    "python": {
+      "version": "1.0.0",
+      "file": "package/python-unionx.wpk",
+      "description": "Python 3 (Skulpt) for UnionX - use it like Linux python"
+    },
+    "ratnote": {
+      "version": "1.0.0",
+      "file": "package/ratnote.wpk",
+      "description": "ratnote - Mousepad-style text editor for UnionX X11 / pwm (registers html css js json txt in pfile)"
+    },
+    "sl": {
+      "version": "5.04.0",
+      "file": "package/sl.wpk",
+      "description": "Cure your bad habit of mistyping ls (UnionX port of sl.c)"
+    },
+    "td": {
+      "version": "1.0.0",
+      "file": "package/td.wpk",
+      "description": "名探偵津田ジョークコマンド（日本語フォントテスト用）"
+    },
+    "tree": {
+      "version": "1.0.0",
+      "file": "package/tree.wpk",
+      "description": "List contents of directories in a tree-like format for UnionX"
+    },
+    "x11-edm": {
+      "version": "2.4.1",
+      "file": "package/x11-edm-2.4.1.wpk",
+      "description": "EDM classic pixel desktop environment and exclusive window manager for UnionX X11-lite (shares standard xserver.js/vt100.js/xaw.js/icons.js/startx/xinit base). Includes full native app suite, login/splash/lock/install screens, setup wizard, and upgraded AppSpot."
     },
     "x11-full": {
       "version": "1.0.0",
       "file": "package/x11-full.wpk",
-      "depends": ["x11"]
+      "depends": [
+        "x11"
+      ],
+      "description": "UnionX X11-lite complete: pwm + xterm + xeyes + oclock + xclock + xlogo + xmessage/xdpyinfo/xlsclients (do not combine with the single packages)"
+    },
+    "x11": {
+      "version": "1.0.0",
+      "file": "package/x11.wpk",
+      "description": "UnionX X11-lite: display server, pwm (TWM work-alike), xterm, xsetroot, xmessage, xdpyinfo, xlsclients, icons, startx"
     }
   }
 }

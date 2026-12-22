@@ -74,6 +74,16 @@ function collectWpkFiles(dir) {
   return results.sort((a, b) => a.localeCompare(b));
 }
 
+let previousPackages = {};
+try {
+  const previousIndex = JSON.parse(fs.readFileSync(OUTPUT_FILE, "utf8"));
+  if (previousIndex && previousIndex.packages && typeof previousIndex.packages === "object") {
+    previousPackages = previousIndex.packages;
+  }
+} catch {
+  // A missing or invalid old index should not block a clean rebuild.
+}
+
 const files = collectWpkFiles(PACKAGE_DIR);
 const packages = {};
 
@@ -91,8 +101,17 @@ for (const relPath of files) {
     file: relPath,
   };
 
-  if (manifest && Array.isArray(manifest.depends) && manifest.depends.length > 0) {
-    item.depends = manifest.depends.map(String);
+  const manifestDepends = manifest && (manifest.depends ?? manifest.dependencies);
+  if (Array.isArray(manifestDepends) && manifestDepends.length > 0) {
+    item.depends = manifestDepends.map(String);
+  } else if (
+    !Array.isArray(manifestDepends) &&
+    previousPackages[pkgName] &&
+    Array.isArray(previousPackages[pkgName].depends) &&
+    previousPackages[pkgName].depends.length > 0
+  ) {
+    // Preserve dependencies maintained in index.json until they are added to the WPK manifest.
+    item.depends = previousPackages[pkgName].depends.map(String);
   }
   if (manifest && manifest.description) {
     item.description = String(manifest.description);

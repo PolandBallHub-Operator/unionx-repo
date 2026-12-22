@@ -5,13 +5,18 @@ on:
     branches:
       - main
     paths:
+      - "package/*.wpk"
       - "package/**/*.wpk"
-      - "scripts/generate-index.mjs"
+      - ".github/workflows/generate-index.mjs"
       - ".github/workflows/update-index.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-index-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build-index:
@@ -25,19 +30,22 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Sync with latest branch contents
+        run: git pull --rebase origin "${GITHUB_REF_NAME}"
+
       - name: Generate index.json
         env:
-          BASE_URL: "https://githubusercontent.com{{ github.repository }}/refs/heads/${{ github.ref_name }}/"
-        run: node scripts/generate-index.mjs
+          BASE_URL: "https://raw.githubusercontent.com/${{ github.repository }}/refs/heads/${{ github.ref_name }}/"
+        run: node .github/workflows/generate-index.mjs
 
       - name: Commit and push index.json if changed
         run: |
-          if git diff --quiet -- index.json && [ -n "$(git ls-files index.json)" ]; then
+          if git diff --quiet HEAD -- index.json; then
             echo "index.json is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.json
           git commit -m "chore: update index.json"
-          git push
+          git push origin "HEAD:${GITHUB_REF_NAME}"
