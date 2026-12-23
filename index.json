@@ -7,6 +7,11 @@
       "file": "package/2nbro.wpk",
       "description": "NanihaNandemo (2N) - web browser for UnionX X11/pwm"
     },
+    "adb": {
+      "version": "1.0.0",
+      "file": "package/adb.wpk",
+      "description": "Android Debug Bridge (WebUSB, based on webadb.js) for UnionX"
+    },
     "appspot": {
       "version": "1.0.0",
       "file": "package/appspot.wpk",
