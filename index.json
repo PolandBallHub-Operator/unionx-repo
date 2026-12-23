@@ -22,6 +22,11 @@
       "file": "package/htop.wpk",
       "description": "Interactive process viewer for UnionX (htop clone)"
     },
+    "iconloaderlib": {
+      "version": "1.0.0",
+      "file": "package/iconloaderlib.wpk",
+      "description": "Pure-JS XPM to PNG converter command for UnionX with resize, scale, filter, and background options"
+    },
     "lynx": {
       "version": "1.0.0",
       "file": "package/lynx.wpk",
