@@ -22,6 +22,11 @@
       "file": "package/gcli.wpk",
       "description": "gcli - Gemini CLI on UnionX (API key and model typed by hand, no login)"
     },
+    "git": {
+      "version": "1.0.0",
+      "file": "package/git.wpk",
+      "description": "git for UnionX using isomorphic-git"
+    },
     "htop": {
       "version": "1.0.0",
       "file": "package/htop.wpk",
