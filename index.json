@@ -77,6 +77,11 @@
       "file": "package/tree.wpk",
       "description": "List contents of directories in a tree-like format for UnionX"
     },
+    "unode": {
+      "version": "1.0.0",
+      "file": "package/unode.wpk",
+      "description": "Node.js compatible runtime for UnionX (node, npm)"
+    },
     "x11-edm": {
       "version": "2.9.0",
       "file": "package/x11-edm-2_9_0.wpk",
