@@ -72,11 +72,6 @@
       "file": "package/tree.wpk",
       "description": "List contents of directories in a tree-like format for UnionX"
     },
-    "x11-edm": {
-      "version": "2.7.0",
-      "file": "package/x11-edm-2_7_0.wpk",
-      "description": "EDM classic pixel desktop environment and exclusive window manager for UnionX X11-lite (shares standard xserver.js/vt100.js/xaw.js/icons.js/startx/xinit base). Includes full native app suite, login/splash/lock/install screens, setup wizard, and upgraded AppSpot."
-    },
     "x11-full": {
       "version": "1.0.0",
       "file": "package/x11-full.wpk",
