@@ -67,6 +67,11 @@
       "file": "package/sl.wpk",
       "description": "Cure your bad habit of mistyping ls (UnionX port of sl.c)"
     },
+    "sqlite3": {
+      "version": "3.54.1",
+      "file": "package/sqlite3.wpk",
+      "description": "SQLite command-line shell 3.54.1 for UnionX (WebAssembly)"
+    },
     "td": {
       "version": "1.0.0",
       "file": "package/td.wpk",
