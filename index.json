@@ -37,6 +37,11 @@
       "file": "package/iconloaderlib.wpk",
       "description": "Pure-JS XPM to PNG converter command for UnionX with resize, scale, filter, and background options"
     },
+    "jq": {
+      "version": "1.8.0",
+      "file": "package/jq.wpk",
+      "description": "jq implemented in pure JavaScript"
+    },
     "lynx": {
       "version": "1.0.0",
       "file": "package/lynx.wpk",
