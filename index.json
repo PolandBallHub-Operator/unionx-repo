@@ -47,6 +47,11 @@
       "file": "package/lynx.wpk",
       "description": "Text-mode web browser for UnionX CUI (Lynx-compatible keybindings, direct HTTP fetch for CORS-enabled/no-CORS sites, VT100 full-screen TUI + line-mode fallback, UTF-8/Shift_JIS/EUC-JP decoding, local file & dump support)"
     },
+    "onionx": {
+      "version": "1.5.0",
+      "file": "package/onionx-1_5_0.wpk",
+      "description": "OnionX: GNOME style desktop for UnionX X11-lite (reuses EDM apps and icons)"
+    },
     "pfile": {
       "version": "1.0.0",
       "file": "package/pfile.wpk",
