@@ -1,0 +1,15 @@
+{
+  "name": "squeakedrat",
+  "version": "1.0.0",
+  "description": "Standalone squeakedrat command for UnionX",
+  "type": "cui",
+  "entry": "squeakedrat",
+  "files": [
+    {
+      "path": "/usr/local/bin/squeakedrat",
+      "mode": "0755",
+      "encoding": "text",
+      "content": "#!/bin/js\nconst argv = ctx.argv || [];\nconst args = argv.slice(1);\n\nif (args.includes('-h') || args.includes('--help')) {\n  ctx.stdout.write(\n    'Usage: squeakedrat [message]\\n' +\n    '  -h, --help  Show this help message\\n'\n  );\n  return 0;\n}\n\nconst msg = args.length > 0 ? args.join(' ') : 'Have you squeaked today?';\nctx.stdout.write('~~(__^·>\\n');\nctx.stdout.write('...\"' + msg + '\"...\\n');\nreturn 0;\n"
+    }
+  ]
+}
