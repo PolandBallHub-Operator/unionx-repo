@@ -17,6 +17,11 @@
       "file": "package/appspot.wpk",
       "description": "AppSpot CLI frontend for the official UnionX WPK repository"
     },
+    "cowsay": {
+      "version": "1.0.0",
+      "file": "package/cowsay.wpk",
+      "description": "Port of Aaron's C cowsay (GPLv3) for UnionX"
+    },
     "gcli": {
       "version": "1.0.0",
       "file": "package/gcli.wpk",
