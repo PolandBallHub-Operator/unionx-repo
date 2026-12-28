@@ -87,6 +87,11 @@
       "file": "package/sqlite3.wpk",
       "description": "SQLite command-line shell 3.54.1 for UnionX (WebAssembly)"
     },
+    "squeakedrat": {
+      "version": "1.0.0",
+      "file": "package/squeakedrat.wpk",
+      "description": "Standalone squeakedrat command for UnionX"
+    },
     "suscode": {
       "version": "2.0.0",
       "file": "package/suscode.wpk",
