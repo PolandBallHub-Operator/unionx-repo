@@ -52,6 +52,11 @@
       "file": "package/lynx.wpk",
       "description": "Text-mode web browser for UnionX CUI (Lynx-compatible keybindings, direct HTTP fetch for CORS-enabled/no-CORS sites, VT100 full-screen TUI + line-mode fallback, UTF-8/Shift_JIS/EUC-JP decoding, local file & dump support)"
     },
+    "onionx": {
+      "version": "2.4.0",
+      "file": "package/onionx-2.4.0.wpk",
+      "description": "OnionX 2.4: UnionX desktop with pkg GUI apps in the launcher, Mouse Sneaked settings editor, OUI theme files (GTK4 CSS compatible, tested with adw-gtk3 and Denim user themes), replaceable icon themes, refreshed Terminal/Files and edm-* apps. Upstream themes are not bundled; see /usr/share/doc/onionx/THEMES.md and RESOURCE-AUDIT.md"
+    },
     "pfile": {
       "version": "1.0.0",
       "file": "package/pfile.wpk",
