@@ -92,6 +92,11 @@
       "file": "package/squeakedrat.wpk",
       "description": "Standalone squeakedrat command for UnionX"
     },
+    "suscode": {
+      "version": "2.2.0",
+      "file": "package/suscode.wpk",
+      "description": "Sus Code: VS Code workbench (code-server UI) fully integrated with OnionX (custom headerbar, OnionX file picker, VFS files, integrated terminal, UnionX GUI browser, real multiple windows incl. auxiliary windows)"
+    },
     "td": {
       "version": "1.0.0",
       "file": "package/td.wpk",
