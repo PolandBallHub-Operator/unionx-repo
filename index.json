@@ -22,6 +22,11 @@
       "file": "package/cowsay.wpk",
       "description": "Port of Aaron's C cowsay (GPLv3) for UnionX"
     },
+    "erofs-utils-unionx": {
+      "version": "1.9.4",
+      "file": "package/erofs-utils-unionx.wpk",
+      "description": "EROFS extraction tools for UnionX (fsck.erofs, dump.erofs), pure JavaScript"
+    },
     "gcli": {
       "version": "1.0.0",
       "file": "package/gcli.wpk",
