@@ -1,0 +1,26 @@
+erofs-utils-unionx
+==================
+
+A JavaScript port of parts of erofs-utils (https://github.com/erofs/erofs-utils).
+
+Upstream licensing (file COPYING of erofs-utils):
+  - fsck/main.c, dump/ and include/erofs_fs.h: MIT
+  - liberofs files in lib/ and include/: "GPL-2.0+ OR MIT"
+This port takes the MIT option.
+
+The LZ4, DEFLATE, MicroLZMA and Zstandard decoders were written for this port
+from the format descriptions; no code of liblz4, zlib, XZ Utils or libzstd is included.
+
+Upstream AUTHORS:
+
+EROFS USERSPACE UTILITIES
+M: Li Guifu <bluce.lee@aliyun.com>
+M: Gao Xiang <xiang@kernel.org>
+M: Huang Jianan <jnhuang95@gmail.com>
+M: Chengyu Zhu <hudsonzhu@tencent.com>
+M: Yifan Zhao <zhaoyifan28@huawei.com>
+R: Chao Yu <chao@kernel.org>
+R: Miao Xie <miaoxie@huawei.com>
+R: Fang Wei <fangwei1@huawei.com>
+S: Maintained
+L: linux-erofs@lists.ozlabs.org
